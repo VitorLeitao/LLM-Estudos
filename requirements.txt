@@ -1,0 +1,6 @@
+transformers>=5.0
+torch
+torchvision
+pillow
+sentencepiece
+sacremoses
